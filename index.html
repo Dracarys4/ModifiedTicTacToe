@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+</head>
+<body id="mainBody" style="background-image: none;">
+    <header>
+        <h1>Tic Tac Toe</h1>
+    </header>
+
+    <main>
+        <p>Turn</p>
+        <div class="gameboard" id="dim3Conditional" style="display: none; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr);">
+            <div class="gamecell" data-position="0"></div>
+            <div class="gamecell" data-position="1"></div>
+            <div class="gamecell" data-position="2"></div>
+            <div class="gamecell" data-position="3"></div>
+            <div class="gamecell" data-position="4"></div>
+            <div class="gamecell" data-position="5"></div>
+            <div class="gamecell" data-position="6"></div>
+            <div class="gamecell" data-position="7"></div>
+            <div class="gamecell" data-position="8"></div>
+        </div>
+        <div class="gameboard" id="dim5Conditional" style="display: none; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(5, 1fr);">
+            <div class="gamecell" data-position="0"></div>
+            <div class="gamecell" data-position="1"></div>
+            <div class="gamecell" data-position="2"></div>
+            <div class="gamecell" data-position="3"></div>
+            <div class="gamecell" data-position="4"></div>
+            <div class="gamecell" data-position="5"></div>
+            <div class="gamecell" data-position="6"></div>
+            <div class="gamecell" data-position="7"></div>
+            <div class="gamecell" data-position="8"></div>
+            <div class="gamecell" data-position="9"></div>
+            <div class="gamecell" data-position="10"></div>
+            <div class="gamecell" data-position="11"></div>
+            <div class="gamecell" data-position="12"></div>
+            <div class="gamecell" data-position="13"></div>
+            <div class="gamecell" data-position="14"></div>
+            <div class="gamecell" data-position="15"></div>
+            <div class="gamecell" data-position="16"></div>
+            <div class="gamecell" data-position="17"></div>
+            <div class="gamecell" data-position="18"></div>
+            <div class="gamecell" data-position="19"></div>
+            <div class="gamecell" data-position="20"></div>
+            <div class="gamecell" data-position="21"></div>
+            <div class="gamecell" data-position="22"></div>
+            <div class="gamecell" data-position="23"></div>
+            <div class="gamecell" data-position="24"></div>
+        </div>
+        <div class="gameboard" id="dim7Conditional" style="display: none; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(7, 1fr);">
+            <div class="gamecell" data-position="0"></div>
+            <div class="gamecell" data-position="1"></div>
+            <div class="gamecell" data-position="2"></div>
+            <div class="gamecell" data-position="3"></div>
+            <div class="gamecell" data-position="4"></div>
+            <div class="gamecell" data-position="5"></div>
+            <div class="gamecell" data-position="6"></div>
+            <div class="gamecell" data-position="7"></div>
+            <div class="gamecell" data-position="8"></div>
+            <div class="gamecell" data-position="9"></div>
+            <div class="gamecell" data-position="10"></div>
+            <div class="gamecell" data-position="11"></div>
+            <div class="gamecell" data-position="12"></div>
+            <div class="gamecell" data-position="13"></div>
+            <div class="gamecell" data-position="14"></div>
+            <div class="gamecell" data-position="15"></div>
+            <div class="gamecell" data-position="16"></div>
+            <div class="gamecell" data-position="17"></div>
+            <div class="gamecell" data-position="18"></div>
+            <div class="gamecell" data-position="19"></div>
+            <div class="gamecell" data-position="20"></div>
+            <div class="gamecell" data-position="21"></div>
+            <div class="gamecell" data-position="22"></div>
+            <div class="gamecell" data-position="23"></div>
+            <div class="gamecell" data-position="24"></div>
+            <div class="gamecell" data-position="25"></div>
+            <div class="gamecell" data-position="26"></div>
+            <div class="gamecell" data-position="27"></div>
+            <div class="gamecell" data-position="28"></div>
+            <div class="gamecell" data-position="29"></div>
+            <div class="gamecell" data-position="30"></div>
+            <div class="gamecell" data-position="31"></div>
+            <div class="gamecell" data-position="32"></div>
+            <div class="gamecell" data-position="33"></div>
+            <div class="gamecell" data-position="34"></div>
+            <div class="gamecell" data-position="35"></div>
+            <div class="gamecell" data-position="36"></div>
+            <div class="gamecell" data-position="37"></div>
+            <div class="gamecell" data-position="38"></div>
+            <div class="gamecell" data-position="39"></div>
+            <div class="gamecell" data-position="40"></div>
+            <div class="gamecell" data-position="41"></div>
+            <div class="gamecell" data-position="42"></div>
+            <div class="gamecell" data-position="43"></div>
+            <div class="gamecell" data-position="44"></div>
+            <div class="gamecell" data-position="45"></div>
+            <div class="gamecell" data-position="46"></div>
+            <div class="gamecell" data-position="47"></div>
+            <div class="gamecell" data-position="48"></div>
+        </div>
+        <button type="button">Reset</button>
+    </main>
+
+    <dialog class="names-dialog">
+        <form>
+            <p class="title">Let's start the game!</p>
+            <p class="player-name">
+                <label for="name1">Player 1's Name:</label>
+                <input type="text" name="name1" id="name1" maxlength="15" required>
+            </p>
+            <p class="player-name">
+                <label for="name2">Player 2's Name:</label>
+                <input type="text" name="name2" id="name2" maxlength="15" required>
+            </p>
+            <label for="theme">Select the Theme:</label>
+            <select id="theme" name="theme">
+                <option value="1">Kpop Demon Hunters</option>
+                <option value="2">Minecraft</option>
+            </select>
+            <label for="characters1">Player 1's Character</label>
+            <select id="characters1" name="characters1">
+                <option>Please select one...</option>
+                <option id="mira1" value="sprites/kpop/mira.png" style="display: none;">Mira</option>
+                <option id="rumi1" value="sprites/kpop/rumi.png" style="display: none;">Rumi</option>
+                <option id="zoey1" value="sprites/kpop/zoey.png" style="display: none;">Zoey</option>
+                <option id="steve1" value="sprites/mc/steveHead.png" style="display: none;">Steve</option>
+                <option id="alex1" value="sprites/mc/alexHead.png" style="display: none;">Alex</option>
+                <option id="pig1" value="sprites/mc/pigHead.png" style="display: none;">Pig</option>
+                <option id="cow1" value="sprites/mc/cowHead.png" style="display: none;">Cow</option>
+                <option id="creeper1" value="sprites/mc/creeperHead.png" style="display: none;">Creeper</option>
+                <option id="enderman1" value="sprites/mc/endermanHead.png" style="display: none;">Enderman</option>
+            </select>
+            <label for="characters2">Player 2's Character</label>
+            <select id="characters2" name="characters2">
+                <option>Please select one...</option>
+                <option id="mira2" value="sprites/kpop/mira.png" style="display: none;">Mira</option>
+                <option id="rumi2" value="sprites/kpop/rumi.png" style="display: none;">Rumi</option>
+                <option id="zoey2" value="sprites/kpop/zoey.png" style="display: none;">Zoey</option>
+                <option id="steve2" value="sprites/mc/steveHead.png" style="display: none;">Steve</option>
+                <option id="alex2" value="sprites/mc/alexHead.png" style="display: none;">Alex</option>
+                <option id="pig2" value="sprites/mc/pigHead.png" style="display: none;">Pig</option>
+                <option id="cow2" value="sprites/mc/cowHead.png" style="display: none;">Cow</option>
+                <option id="creeper2" value="sprites/mc/creeperHead.png" style="display: none;">Creeper</option>
+                <option id="enderman2" value="sprites/mc/endermanHead.png" style="display: none;">Enderman</option>
+            </select>
+            <button id="dim3Button">Board Dimensions: 3x3</button>
+            <button id="dim5Button">Board Dimensions: 5x5</button>
+            <button id="dim7Button">Board Dimensions: 7x7</button>
+        </form>
+    </dialog>
+
+    <dialog class="result-dialog">
+        <h1>Player X Wins!</h1>
+    </dialog>
+
+    <footer>
+        <p>Made by Marc Frances</p>
+        <p>Modified by Andy Andrade for Em</p>
+    </footer>
+</body>
+</html>
